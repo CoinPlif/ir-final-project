@@ -1,0 +1,6 @@
+# Install a CUDA build of PyTorch on the GPU machine first (see README).
+torch==2.10.0
+numpy==1.26.4
+transformers==5.3.0
+tokenizers==0.22.2
+safetensors==0.7.0
